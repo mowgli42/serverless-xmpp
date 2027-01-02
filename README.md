@@ -156,6 +156,7 @@ serverless-xmpp/
 
 ```bash
 pytest tests/ -v
+pytest -q --gherkin-terminal-reporter tests/step_defs/
 cd web_ui && npm test
 ruff check src tests
 ```
